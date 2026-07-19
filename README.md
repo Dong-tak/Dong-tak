@@ -18,6 +18,8 @@ AI 도구를 개발 프로세스 전반에 활용하는 걸 좋아합니다.
 ### 🤖 AI-Native Workflow
 
 <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white" />
 
 기획 → 화면설계서/PRD 작성 → 구현 → 버그 트레이싱 → 배포 전 시크릿 스캔까지,
 개발 전 과정에서 AI를 협업 파트너처럼 사용합니다.
